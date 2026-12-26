@@ -3,38 +3,72 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Omniverse Games — Instant Play</title>
+  <title>Omniverse Games — 1,000+ Instant 3D Cloud Games in 5 MB</title>
+  <meta name="description" content="Play 1,000+ instant 3D racing, sniper, action and arcade games on Android with zero downloads and zero storage waste. Built by Rameshwar Kharade." />
+  <meta property="og:title" content="Omniverse Games — Instant 3D Cloud Gaming Hub" />
+  <meta property="og:description" content="1,000+ instant HTML5 &amp; 3D WebGL games in one 5 MB Android app. Zero downloads, instant play, dark glass UI." />
   <style>
-    :root { --bg: #09090d; --card: #14141c; --accent: #ff6b00; --text: #f4f5fa; --muted: #9fa3b5; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: radial-gradient(circle at top, rgba(255,107,0,0.18), transparent 45%), var(--bg); color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
-    .card { max-width: 560px; width: 100%; background: var(--card); border: 1px solid #252536; border-radius: 22px; padding: 36px 26px; text-align: center; }
-    .logo { width: 72px; height: 72px; margin: 0 auto 16px; border-radius: 18px; background: linear-gradient(135deg, #ff6b00, #ffa000); display: flex; align-items: center; justify-content: center; font-size: 34px; box-shadow: 0 10px 30px rgba(255,107,0,0.35); }
-    h1 { margin: 0 0 8px; font-size: 28px; }
-    .sub { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
-    .pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 26px; }
-    .pill { background: #1e1e2b; border: 1px solid #2d2d40; padding: 6px 12px; border-radius: 999px; font-size: 13px; color: #dde0ee; }
-    .btn { display: inline-block; background: linear-gradient(135deg, #ff6b00, #ff8c00); color: #fff; font-weight: 700; padding: 12px 24px; border-radius: 12px; text-decoration: none; margin: 6px; }
-    .btn-outline { background: transparent; border: 1px solid #35354a; color: #d6d8e6; }
-    footer { margin-top: 26px; font-size: 13px; color: var(--muted); }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body {
+      background: radial-gradient(circle at 20% 10%, rgba(255,122,0,0.22), transparent 42%),
+                  radial-gradient(circle at 85% 30%, rgba(56,189,248,0.14), transparent 44%), #050609;
+      color: #fff; min-height: 100vh; line-height: 1.5;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 42px; }
+    .brand { font-size: 20px; font-weight: 800; letter-spacing: 0.08em; color: #fff; }
+    .brand span { color: #ff8c1a; }
+    .cta-sm { padding: 10px 18px; border-radius: 99px; background: linear-gradient(90deg,#ff8c1a,#ff5500); color: #fff; text-decoration: none; font-weight: 700; font-size: 13px; }
+    .hero { text-align: center; padding: 20px 0 48px; }
+    .pill { display: inline-block; padding: 6px 14px; border-radius: 99px; background: rgba(255,140,26,0.14); border: 1px solid rgba(255,140,26,0.4); color: #ffb057; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 18px; }
+    h1 { font-size: clamp(32px, 6vw, 56px); font-weight: 900; line-height: 1.08; margin-bottom: 16px; }
+    h1 span { background: linear-gradient(90deg,#ffb057,#ff5500); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .sub { max-width: 620px; margin: 0 auto 28px; color: #9ca3af; font-size: 16px; }
+    .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { padding: 14px 28px; border-radius: 14px; background: linear-gradient(90deg,#ff8c1a,#ff5500); color: #fff; text-decoration: none; font-weight: 800; font-size: 15px; box-shadow: 0 10px 30px rgba(255,102,0,0.4); }
+    .btn-ghost { padding: 14px 24px; border-radius: 14px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 24px 0 46px; }
+    .stat { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 18px; text-align: center; }
+    .stat strong { display: block; font-size: 26px; color: #ff9436; }
+    .stat span { font-size: 12px; color: #9ca3af; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.11); border-radius: 20px; padding: 22px; }
+    .card h3 { font-size: 16px; margin-bottom: 8px; color: #fff; }
+    .card p { font-size: 13.5px; color: #9ca3af; }
+    footer { text-align: center; margin-top: 56px; color: #6b7280; font-size: 12.5px; }
+    footer a { color: #ff9436; text-decoration: none; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <div class="logo">🎮</div>
-    <h1>Omniverse Games</h1>
-    <p class="sub">All-in-one instant mobile gaming hub. Play Racing, Action, Sniper, Sports, Cricket, Puzzle &amp; 2-Player games without extra downloads.</p>
-    <div class="pills">
-      <span class="pill">⚡ Instant Play</span>
-      <span class="pill">📱 Lightweight</span>
-      <span class="pill">🕹️ Full-Screen Mode</span>
-      <span class="pill">🔥 Daily Drops</span>
-    </div>
-    <div>
-      <a class="btn" href="mailto:rameshwarkharade001@gmail.com">Contact Support</a>
-      <a class="btn btn-outline" href="./privacy-policy.html">Privacy Policy</a>
-    </div>
-    <footer>Developed by Rameshwar Kharade &bull; &copy; 2026 Omniverse Games</footer>
+  <div class="wrap">
+    <nav>
+      <div class="brand">OMNIVERSE <span>GAMES</span></div>
+      <a class="cta-sm" href="https://rameshwar291010f9.itch.io/omniverse-games-instant-play">Download APK</a>
+    </nav>
+    <section class="hero">
+      <div class="pill">ANDROID CLOUD GAME CENTER</div>
+      <h1>1,000+ Instant 3D Games.<br/><span>Zero Downloads. Only 5 MB.</span></h1>
+      <p class="sub">Stop deleting photos to make space for heavy games. Launch 3D Racing, FPS Sniper, Action, Sports, and Multiplayer hits in one tap inside a sleek Obsidian Glass interface.</p>
+      <div class="btns">
+        <a class="btn-primary" href="https://rameshwar291010f9.itch.io/omniverse-games-instant-play">Download Free APK</a>
+        <a class="btn-ghost" href="#features">Explore Features</a>
+      </div>
+    </section>
+    <section class="stats">
+      <div class="stat"><strong>1,000+</strong><span>Instant Cloud Games</span></div>
+      <div class="stat"><strong>5 MB</strong><span>Ultra-Light Android App</span></div>
+      <div class="stat"><strong>0.2s</strong><span>Instant Game Launch</span></div>
+      <div class="stat"><strong>100% Free</strong><span>No Extra Downloads</span></div>
+    </section>
+    <section id="features" class="grid">
+      <div class="card"><h3>3D-First Action &amp; Racing</h3><p>Curated 3D WebGL racing, drift, sniper, and multiplayer games prioritized right on your home screen.</p></div>
+      <div class="card"><h3>Built-in Gameplay Shield</h3><p>Smooth fullscreen gaming without annoying broken black-screen third-party popups interrupting your match.</p></div>
+      <div class="card"><h3>Obsidian Glass UI</h3><p>Console-grade dark glassmorphism design with smooth splash animation, quick categories, and random play.</p></div>
+      <div class="card"><h3>Get Top Android Games</h3><p>Search and discover top Google Play hits with official icons and one-tap installs alongside instant cloud play.</p></div>
+    </section>
+    <footer>
+      Omniverse Games &bull; Built for Android Gamers &bull; <a href="privacy-policy.html">Privacy Policy</a>
+    </footer>
   </div>
 </body>
 </html>
